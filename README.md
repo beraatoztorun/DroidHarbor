@@ -105,7 +105,7 @@ Bug reports and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.m
 
 ## Automated builds and releases
 
-GitHub Actions builds both platforms for every push and pull request. Pushing a version tag such as `v1.13.0` creates a GitHub Release containing a signed Android APK, an ad-hoc-signed macOS ZIP, a source ZIP, and `SHA256SUMS.txt`.
+GitHub Actions builds both platforms for every push and pull request. Pushing a version tag such as `v1.14.1` creates a GitHub Release containing a signed Android APK, an ad-hoc-signed macOS ZIP, a source ZIP, and `SHA256SUMS.txt`.
 
 Android release signing uses repository secrets and never commits the keystore or its passwords. Before creating the first public version tag, follow [docs/RELEASING.md](docs/RELEASING.md). The macOS community build remains independent of a personal Apple Developer ID and therefore requires the one-time opening procedure documented above.
 
