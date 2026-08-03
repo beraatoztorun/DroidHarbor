@@ -4,7 +4,9 @@ DroidHarbor connects an Android phone and a Mac directly over the same local Wi-
 
 > DroidHarbor is an independent open-source project. It is not affiliated with any device manufacturer, operating-system vendor, or third-party app vendor.
 
-![DroidHarbor icon](assets/droidharbor-logo.png)
+<p align="center">
+  <img src="assets/droidharbor-logo.png" alt="DroidHarbor logo" width="280">
+</p>
 
 ## Features
 
