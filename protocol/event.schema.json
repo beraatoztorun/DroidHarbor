@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DroidHarborEvent",
+  "type": "object",
+  "required": ["version", "type", "deviceName", "timestamp"],
+  "properties": {
+    "version": { "const": 1 },
+    "type": { "enum": ["hello", "heartbeat", "test_notification", "notification", "incoming_call"] },
+    "deviceName": { "type": "string" },
+    "timestamp": { "type": "integer" },
+    "title": { "type": "string" },
+    "body": { "type": "string" }
+  },
+  "additionalProperties": false
+}
